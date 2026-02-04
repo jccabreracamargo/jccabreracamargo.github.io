@@ -1,0 +1,48 @@
+:root {
+  /* =========================================
+     Color Palette - Old Money / Rustic Chic
+     ========================================= */
+  
+  /* Backgrounds */
+  /* Backgrounds */
+  --color-bg-cream: #F5F0E6;    /* Warm Latte Foam */
+  --color-bg-coffee: #3B2F2F;   /* Deep Coffee */
+  --color-bg-espresso: #231711; /* Dark Espresso */
+  
+  /* Typography Colors */
+  --color-text-primary: #2C1E16; /* Very dark brown */
+  --color-text-secondary: #5C4D44; /* Muted earth tone */
+  --color-text-light: #F2F2F2;   /* Off-white */
+  
+  /* Accents */
+  --color-gold: #C5A028;         /* Warmer Aged Gold */
+  --color-caramel: #C18C5D;      /* Caramel accent */
+  --color-border-light: rgba(62, 44, 32, 0.1); 
+
+  /* =========================================
+     Typography
+     ========================================= */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Montserrat', sans-serif;
+  
+  /* Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.5rem;
+  --text-display: 4rem; /* For hero titles */
+
+  /* =========================================
+     Spacing & Layout
+     ========================================= */
+  --container-width: 1200px;
+  --section-padding: 5rem 2rem;
+  --border-radius: 4px; /* Minimal radius, sharp and classic */
+  
+  /* Transitions */
+  --transition-smooth: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
